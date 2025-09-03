@@ -463,7 +463,7 @@ const App = () => {
 					<div>
 						<h1 className="text-8xl font-bold mb-8">Kontext<br />Realtime</h1>		
 						<p className="text-3xl mb-8">
-							Create and edit images using voice commands
+							Use Your Voice And Imagination
 						</p>
 						<canvas ref={visualizerRef} className="visualizer-canvas w-full h-40 my-8"></canvas>
 						<h2 className="text-2xl font-bold opacity-30 cursor-pointer" onClick={() => setIsCommandsOpen(!isCommandsOpen)}>
