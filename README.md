@@ -6,7 +6,7 @@
 
 Create and edit images using your voice.
 
-🍿 [Watch the demo video](https://www.youtube.com/watch?v=72mD_vkG9FU)
+[Watch the demo video](https://www.youtube.com/watch?v=72mD_vkG9FU)
 
 This is a realtime demo of voice-powered function calling
 using [Cloudflare Workers](https://developers.cloudflare.com), [Replicate](https://replicate.com?utm_campaign=kontext-realtime&utm_source=project), and the [OpenAI Realtime API](https://platform.openai.com/docs/api-reference/realtime).
@@ -22,8 +22,8 @@ Here's what you'll need to build this project:
 - An [OpenAI account](https://platform.openai.com/signup). No special plan is required to use the Realtime API Beta.
 - A [Replicate account](https://replicate.com/?utm_campaign=kontext-realtime&utm_source=project).
 - [Node.js 20](https://nodejs.org/en/download/prebuilt-installer) or later.
-- [Git](https://chatgpt.com/share/673d65dc-8e50-8003-8ce2-4bc7053d0e3a) for cloning the project from 
-GitHub.
+- [Git](https://chatgpt.com/share/673d65dc-8e50-8003-8ce2-4bc7053d0e3a) for cloning the project from
+   GitHub.
 - Optional: A [Cloudflare account](https://www.cloudflare.com/plans/free/) if you want to deploy the app to the web. You can sign up and [run workers for free](https://workers.cloudflare.com/).
 
 ## Development
