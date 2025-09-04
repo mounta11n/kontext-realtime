@@ -463,11 +463,11 @@ const App = () => {
 					<div>
 						<h1 className="text-8xl font-bold mb-8">Kontext<br />Realtime</h1>		
 						<p className="text-3xl mb-8">
-							Use Your Voice And Imagination
+							Use Your Voice & Imagination
 						</p>
 						<canvas ref={visualizerRef} className="visualizer-canvas w-full h-40 my-8"></canvas>
 						<h2 className="text-2xl font-bold opacity-30 cursor-pointer" onClick={() => setIsCommandsOpen(!isCommandsOpen)}>
-							Commands {isCommandsOpen ? '▾' : '▸'}
+							Try Out {isCommandsOpen ? '▾' : '▸'}
 						</h2>
 						{isCommandsOpen && (
 							<div className="space-y-3 mb-16 mt-8 text-base">
@@ -508,12 +508,12 @@ const App = () => {
 							))}
 						</div>
 						<footer className="py-8 opacity-70 mt-12">
-							<p>
+							{/* <p>
 								This is a realtime demo of voice-powered function calling
 								using <a href="https://developers.cloudflare.com" className="underline">Cloudflare Workers</a>, <a href="https://replicate.com?utm_campaign=kontext-realtime&utm_source=project" className="underline">Replicate</a>, and the <a href="https://platform.openai.com/docs/api-reference/realtime" className="underline">OpenAI Realtime API</a>. It generates images using <a href="https://replicate.com/black-forest-labs/flux-schnell?utm_campaign=kontext-realtime&utm_source=project" className="underline">Flux Schnell</a> and edits them using <a href="https://replicate.com/black-forest-labs/flux-kontext-pro?utm_campaign=kontext-realtime&utm_source=project" className="underline">Flux Kontext Pro</a>.
-							</p>
+							</p> */}
 							<p className="mt-4">
-								Check out the <a href="https://github.com/zeke/kontext-realtime/" className="underline">code</a>.
+								Check out the <a href="https://github.com/mounta11n/kontext-realtime/" className="underline">code</a>.
 							</p>
 						</footer>
 					</div>
